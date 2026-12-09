@@ -1,0 +1,70 @@
+<style>#ms-home[data-ms-version]{background:#f7f5ed;color:#20392d;font:400 16px/1.45 Arial,Helvetica,sans-serif;width:100%;text-align:left}
+#ms-home[data-ms-version] *{box-sizing:border-box}
+#ms-home[data-ms-version] a{color:inherit;text-decoration:none}
+#ms-home[data-ms-version] a:focus-visible,#ms-drop input:focus-visible+span{outline:3px solid #ae542c;outline-offset:3px}
+body:has(#ms-drop) .custom-html:has(#ms-home),body:has(#ms-drop) #main-content,body:has(#ms-drop) #main-content>.main,body:has(#ms-drop) .main__sections{padding-top:0!important;margin-top:0!important}
+#ms-drop .pf-hero{position:relative;isolation:isolate;background:#30271f;height:clamp(355px,42.5vw,710px);overflow:hidden}
+#ms-drop .pf-desk{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+#ms-drop .pf-caption{position:absolute;inset:auto 0 0;display:flex;align-items:end;justify-content:space-between;gap:18px;padding:60px clamp(20px,5.4vw,90px) 25px;background:linear-gradient(0deg,rgba(18,17,20,.88),rgba(18,17,20,.57) 42%,transparent)}
+#ms-home #ms-drop .pf-caption h1{margin:0;color:#fffaf0!important;font:700 clamp(38px,4.4vw,76px)/1 Arial,Helvetica,sans-serif!important;letter-spacing:-.055em}
+#ms-home #ms-drop .pf-shop{display:inline-flex;align-items:center;justify-content:center;gap:18px;border-radius:5px;background:#a9441a;color:#fff;font:700 16px/1.25 Arial,sans-serif;padding:12px 18px;min-height:45px;white-space:nowrap}
+#ms-home #ms-drop .pf-shop:hover{background:#853618}
+#ms-drop #desk-mats,.ms-beyond{margin:0 auto;max-width:1512px;padding:32px clamp(16px,5.4vw,90px) 40px;scroll-margin-top:65px}
+#ms-drop .pf-collection-head,#ms-home .ms-section-heading{display:flex;align-items:center;justify-content:space-between;gap:14px}
+#ms-home #ms-drop .pf-collection-head h2,#ms-home .ms-section-heading h2{font:700 clamp(24px,2.5vw,40px)/1.12 Arial,sans-serif!important;color:#233d2e!important;letter-spacing:-.045em;margin:0}
+#ms-drop .pf-unit{font-size:12px;color:#48574d}
+#ms-drop .pf-filters{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0 14px}
+#ms-drop .pf-filters label{position:relative;display:inline-flex;align-items:center;min-height:44px;margin:0;cursor:pointer}
+#ms-drop .pf-filters input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+#ms-drop .pf-filters span{border:1px solid #a2ad9f;color:#263f30;background:transparent;border-radius:30px;padding:6px 14px;font:600 14px/1.2 Arial,sans-serif}
+#ms-drop .pf-filters input:checked+span{background:#49314f;border-color:#49314f;color:#fff}
+#ms-drop .pf-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:27px 16px}
+#ms-drop .ms-product,#ms-home .ms-essentials article{min-width:0;margin:0}
+#ms-drop .ms-product a,#ms-home .ms-essentials a{display:block}
+#ms-drop .pf-photo{aspect-ratio:1.88;display:grid;place-items:center;background:#e7e6dc;border:1px solid #d1d2c5;border-radius:8px;overflow:hidden;padding:6% 4%}
+#ms-drop .pf-photo img{display:block;width:100%;height:100%;min-height:0;object-fit:contain;transition:transform .18s ease}
+#ms-drop .ms-product a:hover img{transform:scale(1.035)}
+#ms-drop .pf-card-copy,#ms-home .ms-product-meta{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+#ms-home #ms-drop .pf-card-copy h3,#ms-home .ms-product-meta h3{font:700 18px/1.22 Arial,sans-serif!important;letter-spacing:-.025em;color:#21392d!important;margin:0}
+#ms-drop .pf-price,#ms-home .ms-product-meta>span{font:600 15px/1.3 Arial,sans-serif;color:#21392d;white-space:nowrap}
+#ms-drop .pf-note,#ms-home .ms-product-note{font:400 13px/1.5 Arial,sans-serif;color:#4d584e;margin:21px 0 0}
+#ms-home .ms-beyond{border-top:1px solid #cdd1c5}
+#ms-home .ms-section-heading br{display:none}
+#ms-home .ms-section-heading em:before{content:" ";}
+#ms-home .ms-text-link{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+#ms-home .ms-essentials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+#ms-home .ms-essential-photo{position:relative;aspect-ratio:1.55;background:#e7e6dc;border-radius:8px;overflow:hidden}
+#ms-home .ms-essential-photo img{display:block;width:100%;height:100%;object-fit:contain}
+#ms-home .ms-category-label{position:absolute;top:8px;left:8px;background:#f7f5ed;color:#20392d;padding:4px 7px;font-size:12px}
+#ms-home .ms-brand-story{display:flex;align-items:center;justify-content:center;gap:26px;padding:26px 18px;background:#213c2d;color:#fff8e8}
+#ms-home .ms-brand-story>img{width:84px;height:auto}
+#ms-home .ms-brand-story h2{font-size:26px;line-height:1.1;margin:0 0 9px}
+#ms-home .ms-brand-story p{margin:8px 0}
+@media(max-width:900px){#ms-drop .pf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ #ms-drop .pf-hero{height:auto;aspect-ratio:1.36}
+ #ms-drop .pf-desk{object-position:center}
+ #ms-drop .pf-caption{padding:26px 14px 11px;align-items:center;gap:6px}
+ #ms-home #ms-drop .pf-caption h1{font-size:clamp(26px,7.6vw,46px)!important}
+ #ms-home #ms-drop .pf-shop{gap:7px;padding:8px 12px;font-size:14px;min-height:44px}
+ #ms-drop #desk-mats,#ms-home .ms-beyond{padding:20px 14px 27px}
+ #ms-drop .pf-filters{gap:5px;margin:4px 0 8px}
+ #ms-drop .pf-filters span{padding:6px 10px;font-size:13px}
+ #ms-drop .pf-grid{gap:19px 10px}
+ #ms-drop .pf-card-copy,#ms-home .ms-product-meta{display:grid;gap:3px;margin-top:7px}
+ #ms-home #ms-drop .pf-card-copy h3,#ms-home .ms-product-meta h3{font-size:16px!important}
+ #ms-drop .pf-price{font-size:14px}
+ #ms-home .ms-section-heading{align-items:start;flex-wrap:wrap;gap:3px}
+ #ms-home .ms-essentials{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+ #ms-home .ms-brand-story>img{width:65px}
+ #ms-home .ms-brand-story p{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){#ms-drop .pf-photo img{transition:none}}
+#ms-home:has(#ms-genre-sci-fi:checked) article[data-ms-genre]:not([data-ms-genre="Sci-fi"]){display:none}#ms-home:has(#ms-genre-racing:checked) article[data-ms-genre]:not([data-ms-genre="Racing"]){display:none}#ms-home:has(#ms-genre-horror:checked) article[data-ms-genre]:not([data-ms-genre="Horror"]){display:none}#ms-home:has(#ms-genre-retro:checked) article[data-ms-genre]:not([data-ms-genre="Retro"]){display:none}</style>
+<div id="ms-home" data-ms-version="product-first"><div id="ms-drop">
+<section class="pf-hero" aria-labelledby="pf-title"><img class="pf-desk" src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/pixel-harbor-desk-context.webp" width="1000" height="750" fetchpriority="high" alt="Pixel Harbor gaming desk mat on a wooden desk with a mouse and keyboard"><div class="pf-caption"><h1 id="pf-title">Pixel Harbor</h1><a class="pf-shop" href="#desk-mats">Shop desk mats <span aria-hidden="true">↓</span></a></div></section>
+<section id="desk-mats" aria-labelledby="pf-collection"><div class="pf-collection-head"><h2 id="pf-collection">Gaming desk mats</h2><span class="pf-unit">Prices in USD</span></div><div class="pf-filters" role="radiogroup" aria-label="Filter mats by genre"><label><input type="radio" name="ms-genre" id="ms-genre-all" value="All" checked><span>All</span></label><label><input type="radio" name="ms-genre" id="ms-genre-sci-fi" value="Sci-fi"><span>Sci-fi</span></label><label><input type="radio" name="ms-genre" id="ms-genre-racing" value="Racing"><span>Racing</span></label><label><input type="radio" name="ms-genre" id="ms-genre-horror" value="Horror"><span>Horror</span></label><label><input type="radio" name="ms-genre" id="ms-genre-retro" value="Retro"><span>Retro</span></label></div>
+<div id="product-grid" class="pf-grid"><article class="ms-product" data-ms-genre="Retro"><a href="/products/pixel-harbor-gaming-desk-mat"><div class="pf-photo"><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/pixel-harbor-gaming-desk-mat-cut.webp" width="700" height="380" alt="" loading="lazy"></div><div class="pf-card-copy"><h3>Pixel Harbor</h3><span class="pf-price">$29.99</span></div></a></article><article class="ms-product" data-ms-genre="Racing"><a href="/products/neon-apex-gaming-desk-mat"><div class="pf-photo"><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/neon-apex-gaming-desk-mat-cut.webp" width="700" height="380" alt="" loading="lazy"></div><div class="pf-card-copy"><h3>Neon Apex</h3><span class="pf-price">$29.99</span></div></a></article><article class="ms-product" data-ms-genre="Sci-fi"><a href="/products/orbital-dawn-gaming-desk-mat"><div class="pf-photo"><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/orbital-dawn-gaming-desk-mat-cut.webp" width="700" height="380" alt="" loading="lazy"></div><div class="pf-card-copy"><h3>Orbital Dawn</h3><span class="pf-price">$29.99</span></div></a></article><article class="ms-product" data-ms-genre="Horror"><a href="/products/the-endless-stair-gaming-desk-mat"><div class="pf-photo"><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/the-endless-stair-gaming-desk-mat-cut.webp" width="700" height="380" alt="" loading="lazy"></div><div class="pf-card-copy"><h3>The Endless Stair</h3><span class="pf-price">$29.99</span></div></a></article><article class="ms-product" data-ms-genre="Racing"><a href="/products/wave-runner-gaming-desk-mat"><div class="pf-photo"><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/wave-runner-gaming-desk-mat-cut.webp" width="700" height="380" alt="" loading="lazy"></div><div class="pf-card-copy"><h3>Wave Runner</h3><span class="pf-price">$29.99</span></div></a></article><article class="ms-product" data-ms-genre="Retro"><a href="/products/arcade-static-gaming-desk-mat"><div class="pf-photo"><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/arcade-static-gaming-desk-mat-cut.webp" width="700" height="380" alt="" loading="lazy"></div><div class="pf-card-copy"><h3>Arcade Static</h3><span class="pf-price">$29.99</span></div></a></article><article class="ms-product" data-ms-genre="Sci-fi"><a href="/products/deep-space-engineering-gaming-desk-mat"><div class="pf-photo"><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/deep-space-engineering-gaming-desk-mat-cut.webp" width="700" height="380" alt="" loading="lazy"></div><div class="pf-card-copy"><h3>Deep-Space Engineering</h3><span class="pf-price">$29.99</span></div></a></article><article class="ms-product" data-ms-genre="Horror"><a href="/products/under-surveillance-gaming-desk-mat"><div class="pf-photo"><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/under-surveillance-gaming-desk-mat-cut.webp" width="700" height="380" alt="" loading="lazy"></div><div class="pf-card-copy"><h3>Under Surveillance</h3><span class="pf-price">$29.99</span></div></a></article></div><p class="pf-note">31.5 × 15.5 inches. AI-assisted artwork shown in digital mockups. Accessories pictured are for scale.</p></section></div>
+<section class="ms-beyond ms-section-wrap" aria-labelledby="beyond-title"><div class="ms-section-heading"><div><h2 id="beyond-title">Off-screen<br><em>essentials.</em></h2></div><a class="ms-text-link" href="/collections/all">Explore the whole stash <span aria-hidden="true">↗</span></a></div><div class="ms-essentials"><article id="apparel"><a href="/products/campfire-sword-tee"><div class="ms-essential-photo"><span class="ms-category-label">APPAREL</span><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/campfire-tee.webp" alt="Product mockup of the Campfire and Sword T-shirt" loading="lazy" width="720" height="960"></div><div class="ms-product-meta"><h3>Campfire &amp; Sword Tee</h3><span>From $25.00</span></div></a></article><article><a href="/products/campfire-sword-hoodie"><div class="ms-essential-photo"><span class="ms-category-label">LAYERS</span><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/campfire-hoodie.webp" alt="Product mockup of the Campfire and Sword hoodie" loading="lazy" width="720" height="960"></div><div class="ms-product-meta"><h3>Campfire &amp; Sword Hoodie</h3><span>From $45.00</span></div></a></article><article id="drinkware"><a href="/products/campfire-sword-black-mug"><div class="ms-essential-photo"><span class="ms-category-label">DRINKWARE</span><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/campfire-mug.webp" alt="Product mockup of the Campfire and Sword black mug" loading="lazy" width="720" height="960"></div><div class="ms-product-meta"><h3>Campfire &amp; Sword Mug</h3><span>$20.00</span></div></a></article></div><p class="ms-product-note">Product mockups · Prices in USD before shipping and tax</p></section>
+<section class="ms-brand-story ms-section-wrap"><img src="https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/logo.webp" alt="" width="180" height="180"><div><h2>Good loot.<br>For your everyday.</h2><p>For the desk you come back to. The hoodie you reach for.<br>The little things that make your space feel like yours.</p><a class="ms-text-link" href="/collections/all">Open the stash <span aria-hidden="true">↗</span></a></div></section>
+</div>
