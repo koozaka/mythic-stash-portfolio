@@ -36,7 +36,7 @@ body:has(#ms-fit-jump) .product-info__cta button[data-testid="product.add.to.car
     const guide = document.createElement("section");
     guide.id = "ms-mat-fit";
     guide.setAttribute("aria-labelledby","ms-fit-title");
-    guide.innerHTML = '<img width="1000" height="950" loading="lazy"><div><h2 id="ms-fit-title">Will it fit your desk?</h2><strong class="ms-fit-measure">31.5″ wide × 15.5″ deep</strong><p>About 80 × 39 cm. Measure across your desk, then from the front edge toward your monitor.</p><small>Digital mockup. Keyboard and mouse shown for scale. Accessories sold separately.</small></div>';
+    guide.innerHTML = '<img width="1000" height="950" loading="lazy"><div><h2 id="ms-fit-title">Will it fit your desk?</h2><strong class="ms-fit-measure">31.5″ wide × 15.5″ deep</strong><p>About 80 × 39 cm. Measure across your desk, then from the front edge toward your monitor.</p><small>Illustrative digital mockup. Keyboard, mouse and other desk accessories are not included.</small></div>';
     const photo = guide.querySelector("img");
     photo.src = "https://koozaka.github.io/mythic-stash-portfolio/storefront/v1/fit/" + mat[0] + ".webp";
     photo.alt = mat[1] + " desk mat with a keyboard and mouse, marked 31.5 inches wide and 15.5 inches deep";
