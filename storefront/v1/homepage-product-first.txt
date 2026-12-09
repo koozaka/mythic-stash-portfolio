@@ -22,7 +22,7 @@ body:has(#ms-drop) .custom-html:has(#ms-home),body:has(#ms-drop) #main-content,b
 #ms-drop .ms-product,#ms-home .ms-essentials article{min-width:0;margin:0}
 #ms-drop .ms-product a,#ms-home .ms-essentials a{display:block}
 #ms-drop .pf-photo{aspect-ratio:1.88;display:grid;place-items:center;background:#e7e6dc;border:1px solid #d1d2c5;border-radius:8px;overflow:hidden;padding:6% 4%}
-#ms-drop .pf-photo img{display:block;width:100%;height:100%;min-height:0;object-fit:contain;transition:transform .18s ease}
+#ms-drop .pf-photo img{display:block;width:100%;height:100%;min-height:0;object-fit:contain;mix-blend-mode:multiply;transition:transform .18s ease}
 #ms-drop .ms-product a:hover img{transform:scale(1.035)}
 #ms-drop .pf-card-copy,#ms-home .ms-product-meta{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:10px 0 0}
 #ms-home #ms-drop .pf-card-copy h3,#ms-home .ms-product-meta h3{font:700 18px/1.22 Arial,sans-serif!important;letter-spacing:-.025em;color:#21392d!important;margin:0}
@@ -40,6 +40,14 @@ body:has(#ms-drop) .custom-html:has(#ms-home),body:has(#ms-drop) #main-content,b
 #ms-home .ms-brand-story>img{width:84px;height:auto}
 #ms-home .ms-brand-story h2{font-size:26px;line-height:1.1;margin:0 0 9px}
 #ms-home .ms-brand-story p{margin:8px 0}
+@media(min-width:901px){
+ #ms-drop #desk-mats{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:24px;row-gap:15px;padding-top:20px}
+ #ms-drop .pf-collection-head{justify-content:flex-start}
+ #ms-drop .pf-filters{justify-self:end;margin:0}
+ #ms-drop .pf-grid,#ms-drop .pf-note{grid-column:1/-1}
+ #ms-drop .ms-product a{display:flex;flex-direction:column}
+ #ms-drop .pf-card-copy{order:-1;margin:0 0 9px}
+}
 @media(max-width:900px){#ms-drop .pf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){
  #ms-drop .pf-hero{height:auto;aspect-ratio:1.36}
