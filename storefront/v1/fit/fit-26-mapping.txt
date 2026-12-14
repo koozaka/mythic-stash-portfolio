@@ -1,0 +1,31 @@
+const mats = {
+    "deep-space-engineering-gaming-desk-mat": ["01", "Deep Space Engineering"],
+    "wave-runner-gaming-desk-mat": ["02", "Wave Runner"],
+    "the-endless-stair-gaming-desk-mat": ["03", "The Endless Stair"],
+    "arcade-static-gaming-desk-mat": ["04", "Arcade Static"],
+    "orbital-dawn-gaming-desk-mat": ["05", "Orbital Dawn"],
+    "neon-apex-gaming-desk-mat": ["06", "Neon Apex"],
+    "under-surveillance-gaming-desk-mat": ["07", "Under Surveillance"],
+    "pixel-harbor-gaming-desk-mat": ["08", "Pixel Harbor"],
+    "moonglade-atlas-gaming-desk-mat": ["G01", "Moonglade Atlas"],
+    "moonlit-academy-gaming-desk-mat": ["G02", "Moonlit Academy"],
+    "ash-lake-rest-gaming-desk-mat": ["G03", "Ash Lake Rest"],
+    "cathedral-of-the-hunt-gaming-desk-mat": ["G04", "Cathedral of the Hunt"],
+    "tristram-ember-gaming-desk-mat": ["G05", "Tristram Ember"],
+    "blackreach-expedition-gaming-desk-mat": ["G06", "Blackreach Expedition"],
+    "neon-street-riso-gaming-desk-mat": ["G07", "Neon Street Riso"],
+    "greenpath-paper-theatre-gaming-desk-mat": ["G08", "Greenpath Paper Theatre"],
+    "crimson-wyvern-field-study-gaming-desk-mat": ["G09", "Crimson Wyvern Field Study"],
+    "astral-prism-gaming-desk-mat": ["G10", "Astral Prism"],
+    "silverblade-herbarium-gaming-desk-mat": ["G11", "Silverblade Herbarium"],
+    "ringworld-dawn-gaming-desk-mat": ["G12", "Ringworld Dawn"],
+    "lost-woods-tapestry-gaming-desk-mat": ["G13", "Lost Woods Tapestry"],
+    "mako-city-ink-gaming-desk-mat": ["G14", "Mako City Ink"],
+    "bathysphere-reverie-gaming-desk-mat": ["G15", "Bathysphere Reverie"],
+    "four-seasons-harvest-gaming-desk-mat": ["N01", "Four Seasons Harvest"],
+    "starfall-court-gaming-desk-mat-2": ["B01", "Starfall Court"],
+    "dragon-flight-atlas-gaming-desk-mat": ["B02", "Dragon Flight Atlas"]
+  };
+  function install() {
+    const route = location.pathname.match(/\/products\/([a-z0-9-]+)\/?$/);
+    const mat = route && mats[route[1]];
